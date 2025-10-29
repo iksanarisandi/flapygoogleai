@@ -1,0 +1,5 @@
+{
+  "name": "React Flappy Bird",
+  "description": "A classic Flappy Bird game built with React, TypeScript, and Tailwind CSS. Click or press space to make the bird fly and navigate through the pipes.",
+  "requestFramePermissions": []
+}
